@@ -32,8 +32,8 @@ My final portfolio brings together seven assignments and explains the findings, 
 ## Final Review
 
 The portfolio highlights the importance of reliable evidence, clear communication, stakeholder involvement, and accurate information when evaluating business problems and recommending improvements.
----
 
+---
 
 ## Week 9 – Proposed Archive Service Design
 
