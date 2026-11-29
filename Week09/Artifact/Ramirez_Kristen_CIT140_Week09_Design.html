@@ -1,0 +1,163 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Week 9 editable client design packet</title><style>body{font:17px/1.65 Arial,sans-serif;color:#16313b;background:#eff4f4;max-width:920px;margin:auto;padding:25px}section{background:white;border:1px solid #93aeb8;padding:25px;margin:22px 0}h1,h2{line-height:1.2}button{padding:13px;background:#143d4c;color:white;border:1px solid #143d4c;margin:8px;cursor:pointer}a{color:#065b70}[contenteditable]{padding:18px;min-height:160px;border:2px dashed #568490;background:#f5fafb;white-space:pre-wrap;overflow-wrap:anywhere}[contenteditable]:focus{outline:3px solid #97521c}header{background:#fff;padding:20px} @media print{body{background:white;padding:0;font-size:11pt}header button,#status,.help{display:none}[contenteditable]{border:0;background:white;padding:0}section{break-before:page;border:0;padding:0}section h2{break-after:avoid}}</style></head><body><header><h1>Proposed archive service design</h1><p contenteditable="true" aria-label="Your name and design title"><p class="p1">Kristen Ramirez
+November 29, 2026
+CIT 140 – Week 09
+Archive Request Validation and Routing
+Status: Proposed<br></p></p><p class="help">Replace every prompt below. Use numbered steps or states, named roles, information, decisions and next actions. This editable text route has the same requirements as the diagram route. The browser does not save your typing automatically.</p><button id="save">Save editable HTML</button><button id="print">Print / Save PDF</button><p id="status" role="status"></p></header><section><h2>01 Choice</h2><div contenteditable="true" role="textbox" aria-multiline="true" aria-label="01 Choice"><p class="p1"><b>Problem</b></p><p class="p3">The archive currently allows requests to be dispatched before the reference code and destination are verified. This can cause requests to be sent to the wrong location or returned to the desk for clarification. The existing spreadsheet also lacks required-field checks and consistent status tracking (W09-S01).</p><p class="p1"><b>Design Boundary</b></p><p class="p3">The proposed design begins when a requester submits a request at the service desk and ends when the correct destination keeper acknowledges receipt or the request is returned to the requester for clarification. Retrieving archive contents, processing payments and replacing archive machinery are outside the scope.</p><p class="p4"><b>Comparison of Approaches (W09-S04)</b></p><table border="1" cellspacing="0" cellpadding="8" width="100%" style="width: 100%; border-collapse: collapse; border: 1px solid;"><thead><tr><th style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1"><b>Approach</b></p>
+</th><th style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1"><b>Benefits</b></p>
+</th><th style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1"><b>Limitations</b></p>
+</th></tr></thead><tbody><tr><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">A – Improve the existing register</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Uses familiar tools while adding required-field checks, status tracking and delivery acknowledgment.</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Still requires manual checks and staff coordination.</p>
+</td></tr><tr><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">B – Small request interface</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Provides guided data entry, clearer status information and role-based access.</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Requires implementation, training and support that have not been approved.</p>
+</td></tr></tbody></table>
+<p class="p1"><b>Selected Approach</b></p><p class="p3">I recommend Approach A because it improves the existing workflow without requiring an entirely new application. Staff would verify the required information and reference directory before dispatching requests. Requester contact information would remain restricted to the desk clerk.</p><p class="p3">The main tradeoff is that staff would still need to perform manual checks. However, retaining the existing tools could make it easier to maintain service during the transition.</p><p class="p4">No implementation costs, measured time savings or error-rate improvements have been established. The proposal would require review by Iona Venn and authorization from the Archive Council before implementation (W09-S03, W09-S04).<br></p></div></section><section><h2>02 Design</h2><div contenteditable="true" role="textbox" aria-multiline="true" aria-label="02 Design"><p class="p1"><b>Proposed Future-Process Model</b></p><p class="p3"><b>Step 1 – Receive Request</b><span class="s2"><br>
+The requester provides their name, contact information, archive reference, destination and request summary to the desk clerk.</span></p><p class="p3"><b>Step 2 – Record Request</b><span class="s2"><br>
+The desk clerk records the information in the improved spreadsheet register and assigns a unique request ID. The original information is preserved, even if some details are missing.</span></p><p class="p3"><b>Step 3 – Validate Information</b><span class="s2"><br>
+The desk clerk checks all required fields and compares the reference code and destination against the existing archive directory. The clerk also confirms that the destination is active.</span></p><p class="p4">Decision:</p><ul><li><span class="s1">Complete and valid information: Continue to Step 5.</span></li><li><span class="s1">Missing, invalid or conflicting information: Continue to Step 4.</span></li></ul><p class="p3"><b>Step 4 – Request Clarification</b><span class="s2"><br>
+The desk clerk changes the status to “Awaiting Clarification” and contacts the requester. The request cannot be dispatched until the problem is resolved.</span></p><p class="p3">When the requester supplies corrected information, the clerk records the original issue, corrected details, staff member and time. The request returns to Step 3 for validation. If no correction is received, the request remains awaiting clarification.</p><p class="p3"><b>Step 5 – Prepare for Dispatch</b><span class="s2"><br>
+The desk clerk changes the status to “Ready” and prepares a delivery slip containing the request ID, reference code, destination and delivery status. Requester contact information is excluded. The runner becomes the next responsible role.</span></p><p class="p3"><b>Step 6 – Deliver Request</b><span class="s2"><br>
+The runner accepts the request, and the status changes to “In Delivery.” The runner delivers the slip to the verified destination keeper.</span></p><p class="p3"><b>Step 7 – Acknowledge Receipt</b><span class="s2"><br>
+The destination keeper confirms receipt using the request ID. The status changes to “Received,” and the acknowledgment is recorded with the staff member and time. If the keeper identifies an information or routing problem, the request returns to the desk clerk at Step 4.</span></p><p class="p1"><b>Status Tracking</b></p><p class="p3">Every status change records the request ID, previous status, new status, responsible staff member and time. Clarification and correction history are retained.</p><p class="p6"><b>Role-Based Access</b></p><ul><li><span class="s1">Requester: Receives their request status and instructions for clarification.</span></li><li><span class="s1">Desk clerk: Accesses the complete request record, including contact information and correction history.</span></li><li><span class="s1">Runner: Receives only the request ID, reference, destination and delivery status.</span></li><li><span class="s1">Destination keeper: Receives the request ID, reference, destination and request summary needed to acknowledge receipt.</span></li></ul><p class="p1"><b>Accessibility</b></p><p class="p3">The proposed register and delivery slips use plain labels, legible text and written status and error messages. Staff receive written instructions that do not rely on color alone. The spreadsheet supports keyboard navigation through labeled fields.</p><p class="p1"><b>Route Description</b></p><p class="p3">Normal route: Steps 1 → 2 → 3 → 5 → 6 → 7.</p><p class="p3">Clarification route: Steps 1 → 2 → 3 → 4 → 3. Once the corrected information is validated, the request continues through Steps 5 → 6 → 7.</p><p class="p7">This design is a proposal based on W09-S01 through W09-S04. It has not been implemented or tested in a live archive environment.<br></p></div></section><section><h2>03 Traceability</h2><div contenteditable="true" role="textbox" aria-multiline="true" aria-label="03 Traceability"><p class="p1"><b>Requirements Traceability</b></p><table border="1" cellspacing="0" cellpadding="8" width="100%" style="width: 100%; border-collapse: collapse; border: 1px solid;"><thead><tr><th style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1"><b>Requirement</b></p>
+</th><th style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1"><b>Source</b></p>
+</th><th style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1"><b>Design Element</b></p>
+</th><th style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1"><b>Reason</b></p>
+</th><th style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1"><b>Proposed Check</b></p>
+</th></tr></thead><tbody><tr><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">AR-01</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">W09-S02/S01</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Steps 1–2</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Ensures each request has a unique ID and all required information.</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Verify that N01 contains all six fields and can be located using its request ID after a handoff.</p>
+</td></tr><tr><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">AR-02</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">W09-S02/S01</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Steps 3–4</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Prevents incomplete or invalid requests from being dispatched.</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Verify that E01 remains awaiting clarification until the corrected reference and destination are validated.</p>
+</td></tr><tr><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">AR-03</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">W09-S02/S03</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Steps 5–7</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Establishes responsibility for each handoff and confirms delivery.</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Follow N01 from the desk clerk to the runner and East Records keeper. Locate the keeper’s acknowledgment.</p>
+</td></tr><tr><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">AR-04</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">W09-S02/S01</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Steps 4–7 and Status Tracking</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Maintains accountability and preserves request history.</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Verify that E01 retains its original issue, corrected information, status changes, staff member and time.</p>
+</td></tr><tr><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">AR-05</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">W09-S02/S03</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Step 5 and Role-Based Access</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Protects requester contact information from unnecessary disclosure.</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Confirm that the runner’s delivery slip excludes requester contact information.</p>
+</td></tr><tr><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">AR-06</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">W09-S02/S04</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Accessibility</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Makes instructions and status information understandable without relying on color.</p>
+</td><td style="border: 1px solid; padding: 8px 12px; white-space: nowrap;">
+<p class="p1">Review written error messages, legible labels, staff instructions and keyboard navigation.</p>
+</td></tr></tbody></table>
+<p class="p1"><b>Current Workflow Compared to Proposed Workflow</b></p><p class="p3">Currently, requests can be dispatched before the reference and destination are verified. The existing spreadsheet also lacks required-field checks and consistent records of who changed a request’s status and when.</p><p class="p3">The proposed workflow introduces validation before dispatch, a defined clarification process, assigned handoff responsibilities and documented delivery acknowledgment.</p><p class="p1"><b>Data Quality</b></p><p class="p3">The proposed design improves data completeness, accuracy, consistency and traceability by checking required fields against the existing directory. Missing or invalid information prevents dispatch. Corrections are recorded without removing the original information.</p><p class="p1"><b>Role-Based Access</b></p><p class="p3">The desk clerk can access the complete request record, including requester contact information. The runner receives only the request ID, reference, destination and delivery status. The destination keeper receives the information needed to acknowledge receipt. The requester receives their status and clarification instructions.</p><p class="p4">These changes are intended to address the supplied client requirements. The proposed checks are for future review and do not represent completed live-system tests or measured improvements.<br></p></div></section><section><h2>04 Walkthroughs</h2><div contenteditable="true" role="textbox" aria-multiline="true" aria-label="04 Walkthroughs">Walkthrough 1 – N01: Complete Request
+
+Request ID: Q-241
+Requester: Tessa Rowe
+Contact: Desk mailbox T-14
+Archive reference: CK-042
+Destination: East Records
+Summary: Request a copy of the gate maintenance record.
+
+Process Walkthrough
+
+1. The requester submits the completed request.
+2. The desk clerk records all six required fields.
+3. The clerk verifies that CK-042 belongs to East Records and confirms that the directory entry is active.
+4. Step 4 is bypassed because no clarification is required.
+5. The request is marked “Ready,” and a delivery slip is prepared without requester contact information.
+6. The runner accepts the request, and the status changes to “In Delivery.”
+7. The East Records keeper acknowledges receipt, and the status changes to “Received.”
+
+Expected Outcome: The request reaches the correct destination keeper while maintaining the same request ID, protecting contact information and recording status changes.
+
+Design Review: The walkthrough shows a complete route from submission to acknowledgment. No revision is proposed for this scenario because the required validation, handoff and acknowledgment steps are included.
+
+Walkthrough 2 – E01: Incomplete Request
+
+Request ID: Q-242
+Requester: Daro Lin
+Contact: Desk mailbox D-08
+Original archive reference: CK-099
+Original destination: Missing
+Summary: Request a copy of the gate maintenance record.
+
+Before Correction
+
+1. The requester submits the incomplete request.
+2. The desk clerk records the original information.
+3. Validation identifies that CK-099 does not appear in the directory and that the destination is missing.
+4. The clerk marks the request “Awaiting Clarification,” records both issues and contacts the requester. The request is not dispatched.
+
+After Correction
+
+The supplied correction identifies CK-042 as the correct reference and East Records as the correct destination.
+
+4. The clerk records the corrected information while preserving the original reference, missing destination and clarification history.
+5. The request returns to validation. The clerk confirms that CK-042 belongs to East Records and is active.
+6. The request is marked “Ready,” and a delivery slip is prepared.
+7. The runner accepts the request, and the status changes to “In Delivery.”
+8. The East Records keeper acknowledges receipt, and the status changes to “Received.”
+
+Expected Outcome: The incomplete request is prevented from being dispatched until the information is corrected and validated. The original issue and correction history remain associated with request Q-242.
+
+Design Review: The clarification loop addresses both missing and invalid information. No revision is proposed because the design preserves the original information and requires revalidation before dispatch.
+
+Assumptions, Risks and Next Checks
+
+* The existing archive directory is assumed to be accurate and maintained.
+* Manual validation creates a risk of staff overlooking information or recording incorrect details.
+* The service team should verify that spreadsheet permissions and delivery slips prevent unauthorized access to requester contact information.
+* Staff should test the written instructions, keyboard navigation, status tracking and acknowledgment process before implementation.
+* Iona Venn should review the proposed design before the Archive Council considers authorization.
+
+These walkthroughs use the supplied training examples and represent a review of the proposed process, not live operational testing. No measured improvements in processing time or error rates have been established.</div></section><script>document.getElementById('save').addEventListener('click',()=>{const source='<!doctype html>'+document.documentElement.outerHTML;const u=URL.createObjectURL(new Blob([source],{type:'text/html'}));const a=document.createElement('a');a.href=u;a.download='Lastname_Firstname_CIT140_Week09_Design.html';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);document.getElementById('status').textContent='Filled HTML downloaded. Rename it with your name, save it in Week09/Artifact, and reopen the copy to check it.';});document.getElementById('print').addEventListener('click',()=>print());</script></body></html>
