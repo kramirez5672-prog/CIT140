@@ -34,6 +34,7 @@ My final portfolio brings together seven assignments and explains the findings, 
 The portfolio highlights the importance of reliable evidence, clear communication, stakeholder involvement, and accurate information when evaluating business problems and recommending improvements.
 ---
 
+
 ## Week 9 – Proposed Archive Service Design
 
 This assignment presents a proposed archive request validation and routing process using an improved spreadsheet register and paper handoff system. The design includes requirements traceability, validation checks, role-based access, and walkthroughs of complete and incomplete requests.
