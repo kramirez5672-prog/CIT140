@@ -44,3 +44,23 @@ This assignment presents a proposed archive request validation and routing proce
 - [Editable Design (HTML)](Week09/Artifact/Ramirez_Kristen_CIT140_Week09_Design.html)
 - [Client Design (PDF)](Week09/Artifact/Ramirez_Kristen_CIT140_Week09_Design.pdf)
 - [Week 9 Mission Receipt](Week09/Receipt/Week09_Mission_Receipt.pdf)
+
+## Weeks 10–11 — Safeguards and Acceptance Testing
+
+**Client:** Orison Keep — Archive Request Validation and Routing
+
+**Approach:** Improve the existing spreadsheet register and paper handoff process.
+
+### Original Week 9 Design
+- [Editable Baseline Design](Week09/Artifact/Ramirez_Kristen_CIT140_Week09_Design.html)
+- [Baseline Design PDF](Week09/Artifact/Ramirez_Kristen_CIT140_Week09_Design.pdf)
+
+### Weeks 10–11 Deliverables
+- [Editable Design Review Packet](Week10/Artifact/Ramirez_Kristen_CIT140_Design_Review.html)
+- [Client Design Review PDF](Week10/Artifact/Ramirez_Kristen_CIT140_Design_Review.pdf)
+- [Mission Receipt](Week10/Receipt/Week10-11_Mission_Receipt.pdf)
+
+### Design Review Summary
+The packet includes four risk cards, four safeguards, six acceptance tests, four static design reviews, a marked text design, and before-and-after change evidence.
+
+The proposed design is recommended for transition planning, subject to Iona Venn's review and additional operational testing. Live implementation and operational performance have not been verified.
