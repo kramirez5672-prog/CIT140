@@ -64,3 +64,12 @@ This assignment presents a proposed archive request validation and routing proce
 The packet includes four risk cards, four safeguards, six acceptance tests, four static design reviews, a marked text design, and before-and-after change evidence.
 
 The proposed design is recommended for transition planning, subject to Iona Venn's review and additional operational testing. Live implementation and operational performance have not been verified.
+
+## Final — First Trial Plan
+
+**Client:** Orison Keep — Archive Request Validation and Routing
+
+The First Trial Plan outlines staff preparation, training, request validation, correction history, continuity safeguards, and recommendations for a controlled operational trial.
+
+- [Editable First Trial Plan](Final/Ramirez_Kristen_CIT140_First_Trial_Plan.docx)
+- [First Trial Plan PDF](Final/Ramirez_Kristen_CIT140_First_Trial_Plan.pdf)
