@@ -73,3 +73,77 @@ The First Trial Plan outlines staff preparation, training, request validation, c
 
 - [Editable First Trial Plan](Final/Ramirez_Kristen_CIT140_First_Trial_Plan.docx)
 - [First Trial Plan PDF](Final/Ramirez_Kristen_CIT140_First_Trial_Plan.pdf)
+
+## Final — Client Handoff
+
+**Student:** Kristen Ramirez  
+**Course:** CIT 140 — Introduction to Systems Analysis and Design  
+**Semester:** Fall 2026  
+**Client:** Orison Keep — Archive Request Validation and Routing  
+**Final Design Version:** 1.0 — December 13, 2026
+
+### Final Client Deliverables
+
+- [Editable Final Client Report](Final/Ramirez_Kristen_CIT140_Final_Client_Report.docx)
+- [Final Client Report PDF](Final/Ramirez_Kristen_CIT140_Final_Client_Report.pdf)
+- [Five-Slide Client Briefing PDF](Final/Ramirez_Kristen_CIT140_Final_Briefing_Readable.pdf)
+- [Recorded Client Briefing](https://drive.google.com/file/d/1qyJBOHf2WSDjTdyvGdukH3DO7F2ogeev/view?usp=sharing)
+- [Recording Link PDF](Final/Ramirez_Kristen_CIT140_Final_Video_Link.pdf)
+- [Matching Presentation Transcript](Final/Ramirez_Kristen_CIT140_Final_Transcript.pdf)
+- [Final Mission Receipt](Final/CIT140-Final-Receipt.pdf)
+
+### First Trial Plan
+
+- [Editable First Trial Plan](Final/Ramirez_Kristen_CIT140_First_Trial_Plan.docx)
+- [First Trial Plan PDF](Final/Ramirez_Kristen_CIT140_First_Trial_Plan.pdf)
+
+### Supporting Design and Testing Evidence
+
+**Week 8 — Meridian Forge Client Portfolio**
+
+- [Editable Week 8 Portfolio](Week08/Artifact/Ramirez_Kristen_CIT140_Week08_Portfolio.docx)
+- [Week 8 Portfolio and Index PDF](Week08/Artifact/Ramirez_Kristen_CIT140_Week08_Portfolio.pdf)
+
+Week 8 represents an earlier client case involving Meridian Forge and is separate from the Orison Keep project.
+
+**Week 9 — Orison Keep Original Baseline Design**
+
+- [Editable Baseline Design](Week09/Artifact/Ramirez_Kristen_CIT140_Week09_Design.html)
+- [Baseline Design PDF](Week09/Artifact/Ramirez_Kristen_CIT140_Week09_Design.pdf)
+
+**Weeks 10–11 — Orison Keep Revised Design and Acceptance Testing**
+
+- [Editable Design Review Packet](Week10-11/Artifact/Ramirez_Kristen_CIT140_Design_Review.html)
+- [Design Review Packet PDF — Version 1.0](Week10-11/Artifact/Ramirez_Kristen_CIT140_Design_Review.pdf)
+- [Mission Receipt](Week10-11/Receipt/Week10-11_Mission_Receipt.pdf)
+
+### Final Recommendation
+
+I recommend Approach A, which improves the existing spreadsheet register and paper handoff process through required-field validation, destination verification, privacy safeguards, consistent status tracking and delivery acknowledgment.
+
+The final design includes four safeguards, six acceptance tests and four recorded static design reviews. The revised design addresses the identified outage recovery documentation gap through safeguard K04.
+
+I recommend proceeding with transition planning and a controlled staff trial, subject to Iona Venn's review and Council authorization.
+
+AT04 and AT05 remain Not Run. AT06 passed revised static review, but operational outage testing remains incomplete. Actual implementation, staff performance and measured service improvements have not been verified.
+
+### Career Connection
+
+**Career Interest:** Computer Systems Analyst
+
+**Career Resource:** [U.S. Bureau of Labor Statistics — Computer Systems Analysts](https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm)
+
+As an Information Systems and Technology major, I am interested in pursuing a technical career that combines business operations and technology, particularly within the utility industry.
+
+Three professional skills I developed throughout CIT 140 include:
+
+1. Requirements analysis.
+2. Business process modeling.
+3. Risk assessment and acceptance testing.
+
+My coursework demonstrates these skills through the following artifacts:
+
+- [Week 9 — Systems Design](Week09/Artifact/Ramirez_Kristen_CIT140_Week09_Design.pdf)
+- [Weeks 10–11 — Safeguards and Acceptance Testing](Week10-11/Artifact/Ramirez_Kristen_CIT140_Design_Review.pdf)
+
+My professional development goal is to gain additional hands-on experience with SQL and database management so I can better evaluate, design and improve information systems within an organization.
